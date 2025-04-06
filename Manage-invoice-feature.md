@@ -1,4 +1,4 @@
-# 
+# Sequence Diagram for Manage invoice 
 
 ``` mermaid
 sequenceDiagram
