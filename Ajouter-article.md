@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
     participant UI as "Interface Utilisateur"
     participant Client as "Frontend (HTTP Client)"
